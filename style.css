@@ -1,0 +1,19 @@
+h1 {
+  border-top: 5px solid white;
+}
+
+body {
+   background-color: rgb(183, 132, 167);
+  font-family: Monospace;
+}
+
+a:hover{
+  background-color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius:20px;
+}
+
+a { color: inherit;} 
