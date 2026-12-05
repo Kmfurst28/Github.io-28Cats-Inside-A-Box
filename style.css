@@ -1,6 +1,9 @@
+
 body {
    background-color: rgb(183, 132, 167);
   font-family: Monospace;
+  margin: 8px;
+  webkit-align-content: 
 }
 
 a:hover{
@@ -13,3 +16,15 @@ a:hover{
 }
 
 a { color: inherit;} 
+
+.back_page{
+  margin-top: 900px;
+}
+
+.title {
+  text-align: center;
+}
+
+.card1{
+  margin-top: 10px;
+}
