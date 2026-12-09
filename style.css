@@ -35,4 +35,5 @@ a { color: inherit;}
 
 .card3{
   margin-top: 10px;
+   img { max-width: 100%; height: auto;
 }
