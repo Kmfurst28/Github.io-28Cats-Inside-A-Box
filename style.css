@@ -1,16 +1,14 @@
-.positon{
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip: rect(0 0 0 0);
-    white-space: nowrap;
-}
-
 body {
    background-color: rgb(183, 132, 167);
-  font-family: Monospace;
-  webkit-align-content: 
+   font-family: Monospace;
+   -webkit-text-size-adjust: 100%;
+   max-width: 1200px;
+   margin-inline: auto;
+   padding-inline: 8px;
+   margin-top: 20px;
+   margin-bottom: 40px;
+   margin-right: 60px;
+   margin-left: 60px;
 }
 
 a:hover{
