@@ -19,8 +19,8 @@ body {
   text-align: center;
   padding: 15px 10px;
 
-  border: 4px solid white;   /* add this */
-  margin-bottom: 15px;       /* optional spacing */
+  border: 4px solid white;  
+  margin-bottom: 15px;  
 }
 
 .top-bar a {
@@ -33,9 +33,10 @@ body {
   border: 4px solid #FFF;
   background-color: #B783A7;
   min-height: 85vh;
-  padding: 25px;
+  padding: center 25px;
   margin-top: 15px;
 }
+
 
 .box2 {
   border: 3px solid #B783A7;
