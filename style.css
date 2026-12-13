@@ -27,6 +27,12 @@ body {
   margin-left: 20px;
 }
 
+.top-bar a {
+  text-decoration: none;
+  color: #111;
+  margin-left: 20px;
+}
+
 .page-outline {
   border: 4px solid white;
   background-color: #B783A7;  
@@ -38,9 +44,10 @@ body {
 
 .box2 {
   border: 3px solid #B783A7;
-  width: 30px;
-  height: 20px;
-  padding: 24px;
+  min-height: 85vh;
+  padding: 25px;
+  margin: 15px auto;
+  max-width: 1200px;
   margin-top: 10px;  
 }
 
